@@ -1,7 +1,5 @@
 ![ArchLinux](https://i.imgur.com/WC7LNJh.jpeg)
 
-# 🏔️ Arch Linux Wiki
-
 Welcome to this Arch Linux Wiki.
 This repository is focused on **learning Bash, understanding Linux deeply, and installing Arch Linux manually**, without shortcuts like `archinstall`.
 
