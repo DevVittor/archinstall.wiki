@@ -1,7 +1,5 @@
 ![ArchLinux](https://i.imgur.com/Liy2O6W.jpeg)
 
-# Installing Arch Linux in 2026 (step-by-step)
-
 There won’t be a more important soft skill to learn in 2026 than Bash.
 An excellent way to evolve your skills is to download and install Arch Linux, which is the best option in terms of optimization, customization, and compatibility.\
 With the commands below, you will be able to install Arch Linux without using the `archinstall` command.
